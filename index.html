@@ -24,14 +24,14 @@ article{background:var(--white);border-left:8px solid var(--line);padding:1.5rem
 article h3{font-size:1.7rem}article p{max-width:42rem}.sub{font-weight:600}.tech{font-size:1rem;color:#46546e}
 article.match{border-left-color:var(--mark)}article.dim{opacity:.4}
 dl div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:.25rem 2rem;padding:.7rem 0;border-bottom:1px solid var(--line)}dt{font-weight:600}
-footer{background:var(--ink);color:var(--white);padding:3rem 0}footer a{color:var(--white)}footer p{margin-top:.5rem;overflow-wrap:anywhere}
+footer{background:var(--ink);color:var(--white);padding:3rem 0}footer a{color:var(--white)}.copy{color:var(--white);border-color:var(--white)}footer p{margin-top:.5rem;overflow-wrap:anywhere}
 @media(max-width:40rem){dl div{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <div class="wrap">
 <nav aria-label="Main"><strong>Kavin B</strong><a href="#work">Work</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
-<header><h1>I build web apps and get them running on real servers.</h1>
-<p>I'm Kavin, a Computer Science Engineering undergraduate in Chennai. I work with Node.js, Express.js, React and MySQL, and I'm keen on secure backends and machine learning.</p>
+<header><h1>Hi, I'm Kavin. Welcome to my portfolio.</h1>
+<p>I'm a Computer Science Engineering undergraduate in Chennai. I work with Node.js, Express.js, React and MySQL, and I'm keen on secure backends and machine learning.</p>
 <div class="actions"><a href="#work">See my work</a><a href="Kavin_B_Resume.pdf" download>Download resume</a></div></header>
 <main>
 <section id="work"><h2>Work</h2><p>Pick a technology to see where I've used it.</p>
@@ -48,6 +48,8 @@ footer{background:var(--ink);color:var(--white);padding:3rem 0}footer a{color:va
 </main></div>
 <footer id="contact"><div class="wrap"><h2>Get in touch</h2>
 <p><a href="mailto:b.kavin31102006@gmail.com">b.kavin31102006@gmail.com</a></p>
+<p><a href="https://mail.google.com/mail/?view=cm&fs=1&to=b.kavin31102006@gmail.com" target="_blank" rel="noopener">Write to me in Gmail</a></p>
+<p><button type="button" class="copy">Copy email address</button></p>
 <p><a href="https://www.linkedin.com/in/kavin-balamurugan-51947b319">LinkedIn</a></p>
 <p><a href="https://github.com/bkavin31102006-creator">GitHub</a></p></div></footer>
 <script>
@@ -58,4 +60,6 @@ bs.forEach(b=>b.addEventListener('click',()=>{
  as.forEach(a=>{const m=a.dataset.tech.split('|').includes(f);if(m)n++;a.classList.toggle('match',!!f&&m);a.classList.toggle('dim',!!f&&!m);});
  c.textContent=f?`${f} is used in ${n} of ${as.length} projects, marked in yellow.`:'';
 }));
+const cp=document.querySelector('.copy');
+cp.addEventListener('click',()=>navigator.clipboard.writeText('b.kavin31102006@gmail.com').then(()=>cp.textContent='Email address copied',()=>cp.textContent='Select the address above to copy it'));
 </script></body></html>
