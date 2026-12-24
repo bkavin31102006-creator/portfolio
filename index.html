@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kavin B</title>
+<meta name="description" content="Kavin B, Computer Science Engineering undergraduate in Chennai. Projects, skills and resume.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#e9eef2;--white:#fff;--ink:#14213d;--blue:#1f4fd8;--mark:#ffd23f;--line:#c3ced9}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:1.125rem/1.55 'Source Sans 3',system-ui,sans-serif}
+.wrap{max-width:68rem;margin:auto;padding:0 1.25rem}
+a{color:var(--blue);text-underline-offset:3px}:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.08}
+nav{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;padding-top:1.25rem}nav strong{margin-right:auto}
+header h1{font-size:clamp(2.6rem,8vw,5.5rem);font-weight:800;letter-spacing:-.025em;max-width:14ch;padding:4.5rem 0 1.5rem}
+header p{max-width:36rem;font-size:1.25rem}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;padding:1.75rem 0 4rem}
+.actions a{border:2px solid var(--ink);color:var(--ink);padding:.6rem 1.1rem;text-decoration:none;font-weight:600}
+.actions a:first-child{background:var(--ink);color:var(--white)}
+section{border-top:2px solid var(--ink);padding:2.5rem 0 4rem}h2{font-size:2rem;margin-bottom:1.25rem}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin:.75rem 0 1.5rem}
+button{font:inherit;font-size:1rem;color:var(--ink);background:none;border:1px solid var(--ink);border-radius:99px;padding:.3rem .9rem;cursor:pointer}
+button[aria-pressed=true]{background:var(--mark);font-weight:600}
+article{background:var(--white);border-left:8px solid var(--line);padding:1.5rem;margin-bottom:.75rem;display:grid;gap:.6rem}
+article h3{font-size:1.7rem}article p{max-width:42rem}.sub{font-weight:600}.tech{font-size:1rem;color:#46546e}
+article.match{border-left-color:var(--mark)}article.dim{opacity:.4}
+dl div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:.25rem 2rem;padding:.7rem 0;border-bottom:1px solid var(--line)}dt{font-weight:600}
+footer{background:var(--ink);color:var(--white);padding:3rem 0}footer a{color:var(--white)}footer p{margin-top:.5rem;overflow-wrap:anywhere}
+@media(max-width:40rem){dl div{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<div class="wrap">
+<nav aria-label="Main"><strong>Kavin B</strong><a href="#work">Work</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<header><h1>I build web apps and get them running on real servers.</h1>
+<p>I'm Kavin, a Computer Science Engineering undergraduate in Chennai. I work with Node.js, Express.js, React and MySQL, and I'm keen on secure backends and machine learning.</p>
+<div class="actions"><a href="#work">See my work</a><a href="Kavin_B_Resume.pdf" download>Download resume</a></div></header>
+<main>
+<section id="work"><h2>Work</h2><p>Pick a technology to see where I've used it.</p>
+<div class="filters"><button type="button" aria-pressed="true" data-f="">All work</button><button type="button" aria-pressed="false" data-f="Node.js">Node.js</button><button type="button" aria-pressed="false" data-f="React">React</button><button type="button" aria-pressed="false" data-f="Python">Python</button><button type="button" aria-pressed="false" data-f="MySQL">MySQL</button><button type="button" aria-pressed="false" data-f="TypeScript">TypeScript</button><button type="button" aria-pressed="false" data-f="JWT">JWT</button></div><p id="count" role="status"></p>
+<article data-tech="Node.js|Express.js|MySQL|JWT|Cloudinary|React|TypeScript|Tailwind CSS|Nginx|PM2|Linux"><h3>Recover It</h3><p class="sub">Internship. Campus lost-and-found portal</p><p>A portal for reporting and finding lost items on campus, with a React frontend and an Express backend.</p><p>I deployed it on a Red Hat Enterprise Linux 9.4 machine with Nginx and PM2, and worked through SELinux, firewall and networking problems.</p><p class="tech">Node.js, Express.js, MySQL, JWT, Cloudinary, React, TypeScript, Tailwind CSS, Nginx, PM2, Linux</p><p><a href="https://github.com/bkavin31102006-creator/campus-lost-and-found">View the code on GitHub</a></p></article>
+<article data-tech="Python|FastAPI|React|Vite|YOLO11n|OpenCV|Three.js|SQLite|ReportLab|JWT"><h3>VIMANAM AI</h3><p class="sub">Aircraft surface inspection, built with a team at BuildX Hackathon</p><p>Finds dents and cracks in photos of aircraft surfaces and marks them with bounding boxes.</p><p>Includes a fleet dashboard, a 3D aircraft viewer, search over FAA maintenance guidance and PDF reports.</p><p class="tech">Python, FastAPI, React, Vite, YOLO11n, OpenCV, Three.js, SQLite, ReportLab, JWT</p></article>
+<article data-tech=""><h3>CivicFlow</h3><p class="sub">Planning tool for urban roadworks</p><p>Coordinates road, water, electricity and telecom work so a street is dug up once.</p><p>Flags clashing projects, schedules them together, tests what-if changes and imports work orders using AI.</p></article>
+<article data-tech="Python|pandas|NumPy|scikit-learn|Monte Carlo simulation|Jolpica-F1 API"><h3>F1 race strategy simulator</h3><p class="sub">Tyre wear and pit stop modelling</p><p>Uses lap and pit stop data from nine Las Vegas, Qatar and Abu Dhabi races, 2023 to 2025.</p><p>Models tyre degradation and simulates pit windows to predict strategy and finishing positions.</p><p class="tech">Python, pandas, NumPy, scikit-learn, Monte Carlo simulation, Jolpica-F1 API</p></article>
+<article data-tech="Node.js|Express.js|MySQL|JWT|BCrypt|HTML|CSS|JavaScript"><h3>NovaPay</h3><p class="sub">Banking web application</p><p>Login, deposits, withdrawals and transfers between users.</p><p>Money moves inside atomic MySQL transactions with row locking. All 18 test cases passed.</p><p class="tech">Node.js, Express.js, MySQL, JWT, BCrypt, HTML, CSS, JavaScript</p></article>
+</section>
+<section id="skills"><h2>Skills</h2><dl><div><dt>Languages</dt><dd>Python, Java, C, C++, JavaScript, TypeScript, SQL</dd></div><div><dt>Web and backend</dt><dd>Node.js, Express.js, FastAPI, React, Tailwind CSS, Vite, Three.js, HTML5, CSS3, REST APIs</dd></div><div><dt>AI and data</dt><dd>RAG, machine learning, scikit-learn, pandas, NumPy</dd></div><div><dt>Databases</dt><dd>MySQL, SQLite</dd></div><div><dt>Security</dt><dd>JWT, BCrypt</dd></div><div><dt>Concepts and tools</dt><dd>OOP, MVC, Git, GitHub, Postman, npm, VS Code, Linux (RHEL), Nginx, PM2</dd></div></dl></section>
+<section id="education"><h2>Education</h2><dl><div><dt>B.S. Abdur Rahman Crescent Institute of Science & Technology</dt><dd>B.Tech Computer Science Engineering, 2024 to 2028 (expected)</dd></div><div><dt>Hindu Colony Chellamal Vidhyalya Sr. Sec. School</dt><dd>12th grade 86.4%, 10th grade 87.2%</dd></div></dl></section>
+<section id="certificates"><h2>Certificates</h2><dl><div><dt>Programming with CSS, JavaScript and HTML</dt><dd>BITS Pilani, Dec 2026</dd></div><div><dt>Introduction to HTML, CSS, & JavaScript</dt><dd>IBM, Nov 2026</dd></div><div><dt>Introduction to Cybersecurity Essentials</dt><dd>IBM, Nov 2026</dd></div><div><dt>Encryption and Cryptography Essentials</dt><dd>IBM, Nov 2026</dd></div><div><dt>Machine Learning with Python: Build Real-World ML Models</dt><dd>IBM, Aug 2026</dd></div><div><dt>SQL (Intermediate)</dt><dd>HackerRank, May 2026. ID 83645AA7F3E0</dd></div></dl></section>
+</main></div>
+<footer id="contact"><div class="wrap"><h2>Get in touch</h2>
+<p><a href="mailto:b.kavin31102006@gmail.com">b.kavin31102006@gmail.com</a></p>
+<p><a href="https://www.linkedin.com/in/kavin-balamurugan-51947b319">LinkedIn</a></p>
+<p><a href="https://github.com/bkavin31102006-creator">GitHub</a></p></div></footer>
+<script>
+const bs=document.querySelectorAll('button[data-f]'),as=document.querySelectorAll('article'),c=document.getElementById('count');
+bs.forEach(b=>b.addEventListener('click',()=>{
+ const f=b.dataset.f;let n=0;
+ bs.forEach(x=>x.setAttribute('aria-pressed',x===b));
+ as.forEach(a=>{const m=a.dataset.tech.split('|').includes(f);if(m)n++;a.classList.toggle('match',!!f&&m);a.classList.toggle('dim',!!f&&!m);});
+ c.textContent=f?`${f} is used in ${n} of ${as.length} projects, marked in yellow.`:'';
+}));
+</script></body></html>
